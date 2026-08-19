@@ -1,4 +1,6 @@
-### Aula 04
+### Aula 04 - Conteúdo 12.08.2026
+//A criação do banco de dados está para baixo
+
 Comando para apagar um banco de dados:
 
 ```sql
@@ -57,6 +59,8 @@ CREATE TABLE produtos (
     populacao INT NOT NULL
  );
 ```
+
+![alt text](image-7.png)
 Imagem:
 
 ![alt text](image-1.png)

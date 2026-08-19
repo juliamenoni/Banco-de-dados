@@ -75,4 +75,3 @@ Para sair:
 ```Bash
 q
 ```
----
