@@ -1,5 +1,5 @@
 ### Aula 04 - Conteúdo 12.08.2026
-//A criação do banco de dados está para baixo
+//A criação do banco de dados (cidades) está após as orientações dadas na aula.
 
 Comando para apagar um banco de dados:
 
@@ -33,7 +33,7 @@ Para inserir dados na tabela, utilizei os comandos abaixo:
 INSERT INTO produtos (nome,preco,estoque)
 VALUES('Iphone 17','10000.00','15');
 ``` 
-
+// Agora os passos da criação do BCD
 ---
 ## Criação do Banco de Dados - cidades
 1- Inicialmente utilizei o MOBA para a criação do banco de dados (cidades), com o comando:
