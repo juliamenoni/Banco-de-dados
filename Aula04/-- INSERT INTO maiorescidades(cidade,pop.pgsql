@@ -8,3 +8,7 @@
 --     ('São Paulo','22000000');
 
 --SELECT * FROM maiorescidades;
+-- SELECT cidade, populacao FROM maiorescidades;
+
+-- SELECT cidade,populacao FROM maiorescidades
+-- ORDER BY populacao DESC;

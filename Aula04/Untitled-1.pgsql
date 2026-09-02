@@ -1,0 +1,8 @@
+-- SELECT * FROM maiorescidades
+-- SELECT * FROM maiorescidades WHERE cidade= 'Tóquio'; 
+-- UPDATE maiorescidades
+-- SET populacao= 40000000
+-- WHERE cidade= 'Tóquio';
+-- UPDATE maiorescidades
+-- SET populacao = populacao - 10500
+-- WHERE cidade = 'Tóquio';
